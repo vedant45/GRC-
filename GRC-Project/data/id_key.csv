@@ -1,0 +1,10 @@
+Record,Format,Example,Used in
+Risk,RISK-###,RISK-003,Risk Register
+Control,CTRL-###,CTRL-002,Control Assessment
+Gap,GAP-###,GAP-017,Gap Analysis
+Vendor,VND-###,VND-003,"Vendor Register, Vendor Assessment"
+Policy / Standard / Procedure,POL-### / STD-### / PRO-###,POL-003,Policy Register
+Evidence,EVD-###,EVD-003,Evidence Index
+Audit,AUD-###,AUD-001,Audit Plan
+Corrective action,CAP-###,CAP-001,CAP Tracker
+Risk acceptance (my addition),RA-###,RA-001,Docs/risk-acceptance-RA-001.md

@@ -1,0 +1,55 @@
+Framework,Requirement ID,Requirement (short description),Control ID,Control effectiveness,Compliance status,Evidence IDs,Gap ID,CAP ID,Coverage of requirement,Reference check
+NIST CSF 2.0,PR.AA-01,Identities and credentials managed,CTRL-001,Not Effective,Non-Compliant,EVD-004,GAP-016,CAP-002,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+ISO 27001:2022,A.5.16,Identity management,CTRL-001,Not Effective,Non-Compliant,EVD-004,GAP-016,CAP-002,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC6.1,Logical access security,CTRL-001,Not Effective,Non-Compliant,EVD-004,GAP-016,CAP-002,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,5,Account management,CTRL-001,Not Effective,Non-Compliant,EVD-004,GAP-016,CAP-002,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.AA-05,Access permissions managed and reviewed,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+ISO 27001:2022,A.5.18,Access rights,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC6.2,Register and authorise users; remove when authorisation ends,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC6.3,Remove access when no longer required,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,5,Account management,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Full,From course table; NOT independently re-checked - verify before publishing
+CIS v8,6,Access control management,CTRL-002,Not Effective,Non-Compliant,EVD-003,GAP-017,CAP-001,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+NIST CSF 2.0,PR.AA-03,Users and devices authenticated,CTRL-003,Not Effective,Non-Compliant,EVD-001,GAP-002,CAP-003,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+ISO 27001:2022,A.8.5,Secure authentication,CTRL-003,Not Effective,Non-Compliant,EVD-001,GAP-002,CAP-003,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC6.1,Logical access security,CTRL-003,Not Effective,Non-Compliant,EVD-001,GAP-002,CAP-003,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,6,Access control management,CTRL-003,Not Effective,Non-Compliant,EVD-001,GAP-002,CAP-003,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+NIST CSF 2.0,PR.DS-11,"Backups created, protected, tested",CTRL-004,Partially Effective,Partially Compliant,EVD-002,GAP-003,CAP-004,Partial,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.8.13,Information backup,CTRL-004,Partially Effective,Partially Compliant,EVD-002,GAP-003,CAP-004,Partial,From course table; NOT independently re-checked - verify before publishing
+SOC 2,A1.2,"Environmental protections, backup and recovery infrastructure",CTRL-004,Partially Effective,Partially Compliant,EVD-002,GAP-003,CAP-004,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,11,Data recovery,CTRL-004,Partially Effective,Partially Compliant,EVD-002,GAP-003,CAP-004,Partial,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.DS-11,"Backups created, protected, tested",CTRL-005,Not Effective,Non-Compliant,EVD-002,GAP-003,CAP-004,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,RC.RP-03,Backups verified before restoring,CTRL-005,Not Effective,Non-Compliant,EVD-002,GAP-026,CAP-004,Full,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.8.13,Information backup,CTRL-005,Not Effective,Non-Compliant,EVD-002,GAP-003,CAP-004,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,A1.3,Recovery plan testing,CTRL-005,Not Effective,Non-Compliant,EVD-002,GAP-003,CAP-004,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,11,Data recovery,CTRL-005,Not Effective,Non-Compliant,EVD-002,GAP-003,CAP-004,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.DS-01,Data at rest protected,CTRL-006,Not Effective,Non-Compliant,EVD-005,GAP-004,CAP-005,Full,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.8.24,Use of cryptography,CTRL-006,Not Effective,Non-Compliant,EVD-005,GAP-004,CAP-005,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC6.1,Logical access security,CTRL-006,Not Effective,Non-Compliant,EVD-005,GAP-004,CAP-005,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC6.7,"Restrict transmission, movement and removal of information",CTRL-006,Not Effective,Non-Compliant,EVD-005,GAP-004,CAP-005,Partial,From course table; NOT independently re-checked - verify before publishing
+CIS v8,3,Data protection,CTRL-006,Not Effective,Non-Compliant,EVD-005,GAP-004,CAP-005,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.AT-01,Awareness and training,CTRL-007,Not Effective,Non-Compliant,EVD-006,GAP-019,CAP-007,Full,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.6.3,"Information security awareness, education and training",CTRL-007,Not Effective,Non-Compliant,EVD-006,GAP-019,CAP-007,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC1.4,Commitment to competence,CTRL-007,Not Effective,Non-Compliant,EVD-006,GAP-019,CAP-007,Partial,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC2.2,Internal communication of responsibilities,CTRL-007,Not Effective,Non-Compliant,EVD-006,GAP-019,CAP-007,Partial,From course table; NOT independently re-checked - verify before publishing
+CIS v8,14,Security awareness and skills training,CTRL-007,Not Effective,Non-Compliant,EVD-006,GAP-019,CAP-007,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,RS.MA-01,Incident response plan carried out,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-005,CAP-006,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,ID.IM-04,Incident response plans maintained and improved,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-015,CAP-006,Full,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.5.24,Incident management planning and preparation,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-005,CAP-006,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC7.3,Evaluate security events,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-005,CAP-006,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC7.4,Incident response programme,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-005,CAP-006,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,17,Incident response management,CTRL-008,Not Effective,Non-Compliant,EVD-007,GAP-005,CAP-006,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.PS-02,Software maintained and updated,CTRL-009,Not Tested,Not Assessed,EVD-009,GAP-020,CAP-014,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,ID.RA-01,Vulnerabilities identified and recorded,CTRL-009,Not Tested,Not Assessed,EVD-009,GAP-013,CAP-014,Partial,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.8.8,Management of technical vulnerabilities,CTRL-009,Not Tested,Not Assessed,EVD-009,GAP-020,CAP-014,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC7.1,Detect and monitor vulnerabilities,CTRL-009,Not Tested,Not Assessed,EVD-009,GAP-020,CAP-014,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+CIS v8,7,Continuous vulnerability management,CTRL-009,Not Tested,Not Assessed,EVD-009,GAP-020,CAP-014,Full,From course table; NOT independently re-checked - verify before publishing
+NIST CSF 2.0,PR.AA-06,Physical access managed and monitored,CTRL-010,Not Effective,Non-Compliant,EVD-008,GAP-018,CAP-008,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+ISO 27001:2022,A.7.2,Physical entry,CTRL-010,Not Effective,Non-Compliant,EVD-008,GAP-018,CAP-008,Full,From course table; NOT independently re-checked - verify before publishing
+SOC 2,CC6.4,Restrict physical access,CTRL-010,Not Effective,Non-Compliant,EVD-008,GAP-018,CAP-008,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+NIST CSF 2.0,GV.SC-06,Due diligence before engaging suppliers,CTRL-011,Not Tested,Not Assessed,EVD-010; EVD-012,GAP-009,CAP-011,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+ISO 27001:2022,A.5.19,Information security in supplier relationships,CTRL-011,Not Tested,Not Assessed,EVD-010; EVD-012,GAP-009,CAP-011,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC9.2,Vendor and business partner risk,CTRL-011,Not Tested,Not Assessed,EVD-010; EVD-012,GAP-009,CAP-011,Partial,From course table; NOT independently re-checked - verify before publishing
+CIS v8,15,Service provider management,CTRL-011,Not Tested,Not Assessed,EVD-010; EVD-012,GAP-009,CAP-011,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+NIST CSF 2.0,GV.PO-01,Cybersecurity risk policy established and communicated,CTRL-012,Not Effective,Non-Compliant,EVD-011,GAP-001,CAP-010,Full,From course table; NOT independently re-checked - verify before publishing
+ISO 27001:2022,A.5.1,Policies for information security,CTRL-012,Not Effective,Non-Compliant,EVD-011,GAP-001,CAP-010,Full,Cross-checked against a public listing 2026-12-16 (confirm on official source)
+SOC 2,CC5.3,Policies and procedures deployed,CTRL-012,Not Effective,Non-Compliant,EVD-011,GAP-001,CAP-010,Partial,Cross-checked against a public listing 2026-12-16 (confirm on official source)

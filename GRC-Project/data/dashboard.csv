@@ -1,0 +1,28 @@
+Northbeach Family Clinic - GRC dashboard (fictional)
+Measure,Value,,"Heat map (inherent): likelihood down, impact across"
+Total risks,17,,,1,2,3,4,5
+"High and Critical risks, inherent",11,,5,0,0,0,0,0
+"High and Critical risks, residual (after planned treatment)",0,,4,0,0,1,5,0
+Average inherent score,11.8824,,3,0,0,2,3,2
+Average residual score,6.9412,,2,0,1,1,2,0
+Controls rated Effective,0,,1,0,0,0,0,0
+"Average maturity, current",0.6154
+"Average maturity, target",2.8077
+Tier 1 vendors,2
+Tier 1 vendors not assessed,0
+Policies overdue for review,0
+Open CAPs,16
+Overdue CAPs,0
+Chart data (feeds the charts below)
+Level,Inherent,Residual
+Low,1,2
+Medium,5,15
+High,11,0
+Critical,0,0
+CAP status,Count
+Open,13
+In Progress,3
+Delayed,0
+"Completed, Pending Verification",0
+Closed,0
+Residual = expected score after planned CAPs are verified (A11). Compliance % covers mapped controls only (Coverage Summary).

@@ -1,0 +1,29 @@
+ID,Fact (scenario - the only things known)
+F01,"50 staff: 12 clinicians, 8 nurses, 15 reception and admin, 5 management, 10 casual or locum staff."
+F02,"Two sites (main clinic and a satellite clinic). About 12,000 active patient records, including health information."
+F03,Reception staff turnover is about 40% a year.
+F04,Reception PCs use shared generic logins so staff can swap quickly.
+F05,"Patient records live in CarePoint EHR, a cloud system run by an outside vendor (VND-001)."
+F06,"Online booking runs on MedSched (VND-002), which holds names, phone numbers and reasons for visit."
+F07,Email and documents are on Microsoft 365. Multifactor authentication (MFA) is on for the two admin accounts only.
+F08,Scanned referral letters sit on an on-site file server. A backup device in the same building copies it nightly. Nobody has ever tried a restore.
+F09,"One part-time IT officer plus an outsourced provider, NorthIT Services (VND-003), which has administrator access to everything."
+F10,Payroll is outsourced to ClearPay (VND-004). Pathology results arrive through the PathLink portal (VND-005).
+F11,"A cleaning contractor, BrightClean (VND-006), has after-hours key access. Entries are not logged."
+F12,The only written security document is a one-page acceptable use policy from 2019.
+F13,"There is no incident response plan. Nobody knows who to call, or when a breach must be reported."
+F14,30 laptops are not encrypted. Some clinicians take them home.
+F15,No security awareness training has ever been given. Phishing emails reach inboxes weekly.
+F16,"The clinic must follow health privacy law. CHOSEN: Australia, Privacy Act 1988 (Cth), including the Australian Privacy Principles (APP 11 security of personal information) and the Notifiable Data Breaches (NDB) scheme in Part IIIC."
+ID,"Assumption (mine, labelled as assumptions)"
+A1,Clinicians and nurses have individual accounts; only reception uses shared logins (F04 names reception only).
+A2,The 30 unencrypted laptops (F14) are the clinic's whole laptop fleet.
+A3,"NorthIT's administrator access (F09) is not tied to named individuals, not MFA-protected and not reviewed. The scenario says nothing to the contrary."
+A4,No monthly patching routine or patch report exists (F12: no written procedures; IT officer is part-time).
+A5,No offline downtime procedure exists if CarePoint EHR is unavailable.
+A6,HR duties (confirming leavers) sit with the Practice Manager. The Clinic Director is the top decision-maker and risk approver.
+A7,"Australian law applies (Privacy Act 1988, APPs, NDB scheme). Check current text on oaic.gov.au before relying on it."
+A8,Impact dollar bands use the course defaults and were not adjusted for the clinic's size.
+A9,"All corrective action dates run from the opened date 2026-12-14: Critical 30, High 60, Medium 90, Low 180 days."
+A10,All evidence is SIMULATED from scenario facts or course training data. Nothing here is a real organisation's data.
+A11,"Residual risk means the expected score AFTER the planned treatment (CAPs) is done, as in the course worked examples. Until a CAP is verified, the control ratings show where the clinic really is."

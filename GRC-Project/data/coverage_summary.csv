@@ -1,0 +1,7 @@
+Framework,Total pairs,Compliant,Partial,Non-compliant,% compliant (strict),% weighted (partial = half)
+NIST CSF 2.0,15,0,1,11,0,0.0333
+ISO 27001:2022,12,0,1,9,0,0.0417
+SOC 2,16,0,1,13,0,0.0312
+CIS v8,11,0,1,8,0,0.0455
+Method: strict % = Compliant / total mapped pairs. Weighted % counts each Partially Compliant as half. No pair is Not Applicable. 'Not Assessed' pairs count in the total but not as compliant.
+"Caution: this covers only the 12 mapped controls (54 pairs). It is not a percentage of NIST CSF (106 subcategories), ISO Annex A (93 controls) or a full SOC 2 or CIS scope."

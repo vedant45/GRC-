@@ -1,0 +1,11 @@
+#,Check,Result,Expect,Status
+1,High or Critical risks with no owner,0,0,PASS
+2,Residual score above inherent,0,0,PASS
+3,Controls needing remediation with no CAP,0,0,PASS
+4,Mapping rows pointing to an unknown control,0,0,PASS
+5,Non-compliant mapping rows with no CAP,0,0,PASS
+6,Tier 1 vendors with no assessment,0,0,PASS
+7,Closed CAPs with a verification problem,0,0,PASS
+8,Policies with no owner,0,0,PASS
+,Overall,,,ALL PASS
+,"Also check by eye: IDs unique, dates are real dates, dropdown values consistent, no real personal or company data."

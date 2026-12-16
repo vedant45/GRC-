@@ -1,0 +1,7 @@
+Vendor ID,Vendor,Service provided,Internal owner,Data sensitivity (1-3),Access (1-3),Criticality (1-3),Replaceability (1-3),Total score,Tier,Assessment %,Rating,Decision,Last assessed,Next review,Contract end date,Related risk IDs
+VND-001,CarePoint EHR,Patient records (cloud),Practice Manager,3,1,3,3,10,Tier 1,0.85,Strong,Approve,2026-12-14,2027-12-14,TBC,RISK-011
+VND-002,MedSched,Online booking,Practice Manager,3,2,2,2,9,Tier 2,0.65,Acceptable,Approve,2026-12-14,2028-12-14,TBC,RISK-010
+VND-003,NorthIT Services,"Managed IT, admin access",Practice Manager,3,3,3,2,11,Tier 1,0.45,Weak,Do not approve until remediated,2026-12-14,2027-12-14,TBC,RISK-005; RISK-015
+VND-004,ClearPay,Payroll,Practice Manager,3,1,2,2,8,Tier 2,,,,,,TBC,RISK-016
+VND-005,PathLink,Pathology results portal,Practice Manager,3,1,2,2,8,Tier 2,,,,,,TBC,RISK-012
+VND-006,BrightClean,"Cleaning, after-hours keys",Practice Manager,2,2,1,1,6,Tier 3,,,,,,TBC,RISK-006

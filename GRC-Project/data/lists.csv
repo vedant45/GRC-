@@ -1,0 +1,13 @@
+Likelihood (1-5),Impact (1-5),Response,Status,Category,Implementation status,Effectiveness,Tier|Rating,Decision,Assessment method,Vendor response,CAP status,Severity,CAP source type,Policy type,Policy status,Nature,Function,Maturity (0-4),Compliance status
+1,1,Accept,Open,Security,Implemented,Effective,Tier 1|Strong,Approve,Examine,Yes,Open,Critical,Control assessment,Policy,Planned,Administrative,Preventive,0,Compliant
+2,2,Avoid,In Progress,Operational,Partially Implemented,Partially Effective,Tier 1|Acceptable,Approve with conditions,Examine; Interview,Partial,In Progress,High,Gap analysis,Standard,Draft,Technical,Detective,1,Partially Compliant
+3,3,Mitigate,Closed,Financial,Not Implemented,Not Effective,Tier 1|Weak,Do not approve until remediated,Examine; Interview (evidence requested),No,Delayed,Medium,Risk treatment,Procedure,Approved,Physical,Corrective,2,Non-Compliant
+4,4,Transfer,,Compliance,Not Applicable,Not Tested,Tier 1|Unacceptable,Reject,Examine; Interview; Observe,N/A,"Completed, Pending Verification",Low,Vendor assessment,,Retired,,,3,Not Assessed
+5,5,,,Technical,,,Tier 2|Strong,Approve,Examine; Interview; Test,,Closed,,Audit,,,,,4
+,,,,Third-Party,,,Tier 2|Acceptable,Approve,Examine; Test,,,,Incident or near miss
+,,,,,,,Tier 2|Weak,Approve with conditions,Interview,,,,Management review
+,,,,,,,Tier 2|Unacceptable,Reject,Interview (evidence requested)
+,,,,,,,Tier 3|Strong,Approve,Interview; Examine
+,,,,,,,Tier 3|Acceptable,Approve,Observe
+,,,,,,,Tier 3|Weak,Approve,Test
+,,,,,,,Tier 3|Unacceptable,Escalate

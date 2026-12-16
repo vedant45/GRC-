@@ -1,0 +1,2 @@
+Audit ID,Area or control,Objective,Criteria,Period covered,Auditor,Planned date,Status,Findings count,Report link
+AUD-001,CTRL-002 Leaver disablement,Test whether leaver accounts are disabled within 24 hours of departure,POL-003 statement 5; PRO-001,Last 12 months,"GRC analyst (internal, self-review)",2026-12-10,Reported,1,Audit/AUD-001_Audit_Report.md

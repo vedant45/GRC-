@@ -1,0 +1,13 @@
+Inherent risk heat map (count of risks)
+Rows: likelihood 5 (top) to 1. Columns: impact 1 to 5. Shading shows the rating band of likelihood x impact.
+L \ I,1,2,3,4,5
+5,0,0,0,0,0
+4,0,0,1,5,0
+3,0,0,2,3,2
+2,0,1,1,2,0
+1,0,0,0,0,0
+Count by level,Inherent,Residual
+Low,1,2
+Medium,5,15
+High,11,0
+Critical,0,0

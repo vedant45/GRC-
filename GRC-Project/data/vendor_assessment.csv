@@ -1,0 +1,31 @@
+Vendor ID,Question number,Domain,Question,Response,Points,Evidence or comment,,Note
+VND-001,1,Governance,Does the vendor have written security policies reviewed at least yearly?,Yes,2,[ILLUSTRATIVE] Policies reviewed annually,,"VND-002 is the course worked example. VND-001 and VND-003 answers are ILLUSTRATIVE (invented, labelled in the comment column)."
+VND-001,2,Access,Is MFA required for staff and administrator access to customer data?,Yes,2,[ILLUSTRATIVE] MFA enforced for staff and customer admins
+VND-001,3,Data protection,Is customer data encrypted at rest and in transit?,Yes,2,[ILLUSTRATIVE] Encrypted at rest and in transit
+VND-001,4,Incident response,Is there a tested incident plan with a stated customer notification time?,Partial,1,"[ILLUSTRATIVE] Plan tested; customer notice within 5 business days, not hours"
+VND-001,5,Continuity,"Are backups taken and recovery tested, with stated recovery objectives?",Yes,2,"[ILLUSTRATIVE] Offsite backups, recovery tested twice a year, stated recovery objectives"
+VND-001,6,Vulnerability management,"Is patching routine, and is penetration testing done at least yearly?",Yes,2,[ILLUSTRATIVE] Monthly patching; yearly independent penetration test
+VND-001,7,Subcontractors,Are subcontractors disclosed and held to the same duties?,Partial,1,[ILLUSTRATIVE] Subcontractors listed in privacy terms; flow-down not evidenced
+VND-001,8,People,Are staff screened and trained in security?,Yes,2,[ILLUSTRATIVE] Screening and annual training
+VND-001,9,Assurance,Is there a current SOC 2 Type II or ISO 27001 certificate that covers the service?,Yes,2,"[ILLUSTRATIVE] SOC 2 Type II, 12 months ending within the last year, unqualified, one access review exception to read"
+VND-001,10,Exit,Are data return and deletion at contract end defined?,Partial,1,[ILLUSTRATIVE] Export in standard format; deletion within 60 days
+VND-002,1,Governance,Does the vendor have written security policies reviewed at least yearly?,Yes,2,Policies dated this year
+VND-002,2,Access,Is MFA required for staff and administrator access to customer data?,Partial,1,"MFA for staff, optional for customer admins"
+VND-002,3,Data protection,Is customer data encrypted at rest and in transit?,Yes,2,Encryption in transit and at rest
+VND-002,4,Incident response,Is there a tested incident plan with a stated customer notification time?,Partial,1,Says 'promptly'; no hours stated
+VND-002,5,Continuity,"Are backups taken and recovery tested, with stated recovery objectives?",Yes,2,"Daily backups, tested annually"
+VND-002,6,Vulnerability management,"Is patching routine, and is penetration testing done at least yearly?",Partial,1,Penetration test every two years
+VND-002,7,Subcontractors,Are subcontractors disclosed and held to the same duties?,Partial,1,Subcontractor list only on request
+VND-002,8,People,Are staff screened and trained in security?,Yes,2,Screening and annual training
+VND-002,9,Assurance,Is there a current SOC 2 Type II or ISO 27001 certificate that covers the service?,No,0,No SOC 2 or ISO 27001
+VND-002,10,Exit,Are data return and deletion at contract end defined?,Partial,1,Deletion within 90 days on request
+VND-003,1,Governance,Does the vendor have written security policies reviewed at least yearly?,Partial,1,[ILLUSTRATIVE] Policies exist; last reviewed two years ago
+VND-003,2,Access,Is MFA required for staff and administrator access to customer data?,No,0,[ILLUSTRATIVE] MFA not enforced for technician access to client environments
+VND-003,3,Data protection,Is customer data encrypted at rest and in transit?,Yes,2,[ILLUSTRATIVE] Encrypted in transit and at rest on their systems
+VND-003,4,Incident response,Is there a tested incident plan with a stated customer notification time?,No,0,[ILLUSTRATIVE] No tested incident plan; no customer notification time
+VND-003,5,Continuity,"Are backups taken and recovery tested, with stated recovery objectives?",Partial,1,[ILLUSTRATIVE] Backups taken; recovery not tested
+VND-003,6,Vulnerability management,"Is patching routine, and is penetration testing done at least yearly?",Partial,1,[ILLUSTRATIVE] Patching routine; no penetration test
+VND-003,7,Subcontractors,Are subcontractors disclosed and held to the same duties?,Partial,1,[ILLUSTRATIVE] Uses a subcontractor for after-hours support; not disclosed in contract
+VND-003,8,People,Are staff screened and trained in security?,Yes,2,[ILLUSTRATIVE] Staff screened and trained
+VND-003,9,Assurance,Is there a current SOC 2 Type II or ISO 27001 certificate that covers the service?,No,0,[ILLUSTRATIVE] No SOC 2 or ISO 27001
+VND-003,10,Exit,Are data return and deletion at contract end defined?,Partial,1,[ILLUSTRATIVE] Return of data on request; no deletion terms

@@ -1,0 +1,10 @@
+# SIMULATED course training data: 3 of the last 8 leavers still active more than 30 days after departure. Disable dates for the other 5 were not recorded in the extract.
+leaver,last_working_day,account_status_on_2026-12-10
+L01,2026-09-18,Active (more than 30 days)
+L02,2026-10-02,Active (more than 30 days)
+L03,2026-10-30,Active (more than 30 days)
+L04,2026-06-12,Disabled (date not recorded)
+L05,2026-07-03,Disabled (date not recorded)
+L06,2026-08-14,Disabled (date not recorded)
+L07,2026-11-06,Disabled (date not recorded)
+L08,2026-11-27,Disabled (date not recorded)
